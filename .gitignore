@@ -17,3 +17,8 @@ node_modules/
 
 # IDE files
 .vscode/
+
+# SQLite database files
+*.db
+*.db-shm
+*.db-wal
